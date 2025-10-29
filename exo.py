@@ -226,7 +226,10 @@ def vol(a):
     return list
 
 def temps_vol(n):
-	return len(vol(n)) - 1
-print(temps_vol(12))
+	return len(vol(n))
+
+def altitude_max(n):
+	return max(vol(n))
+print(altitude_max(12))
 
 
