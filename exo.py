@@ -225,6 +225,8 @@ def vol(a):
         list.append(a)
     return list
 
-print(vol(87))
+def temps_vol(n):
+	return len(vol(n)) - 1
+print(temps_vol(12))
 
 
