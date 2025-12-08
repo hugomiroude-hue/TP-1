@@ -28,7 +28,6 @@ def est_bissextile(n):
 
 #exercice 14
 def puissance(f):
-	p = int(input("Entrez une puissance (entier positif) : "))
 	for i in range(p):
 		S =S+n**J
 		J+=1
